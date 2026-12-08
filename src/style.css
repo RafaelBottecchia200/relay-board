@@ -1,0 +1,275 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f5f3ed;
+  color: #1d2830;
+  font:
+    15px/1.45 Inter,
+    Arial,
+    sans-serif;
+}
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+button,
+select {
+  cursor: pointer;
+}
+button:disabled {
+  opacity: 0.6;
+}
+header {
+  background: #19252e;
+  color: white;
+  padding: 16px 5vw;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+header b {
+  font-size: 23px;
+  letter-spacing: -1px;
+}
+header i {
+  font-style: normal;
+  color: #f9c878;
+}
+small,
+code,
+time,
+header span,
+.strip span,
+.move {
+  font:
+    600 11px/1.5 ui-monospace,
+    monospace;
+  letter-spacing: 0.035em;
+}
+header span {
+  color: #ade2ca;
+}
+main {
+  max-width: 1520px;
+  margin: auto;
+  padding: 36px 5vw;
+}
+.heading,
+.strip,
+.meta,
+.move,
+.actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.heading {
+  flex-wrap: wrap;
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+h1 {
+  font-size: clamp(40px, 5vw, 72px);
+  letter-spacing: -0.065em;
+  line-height: 1.13;
+}
+h2 {
+  font-size: 22px;
+  letter-spacing: -0.045em;
+}
+h3 {
+  font-size: 21px;
+  line-height: 1.18;
+  letter-spacing: -0.035em;
+  margin: 14px 0 6px;
+}
+p {
+  color: #56616a;
+}
+.heading p {
+  margin-top: 8px;
+}
+button {
+  padding: 9px 15px;
+  border: 1px solid #bdc5c6;
+  border-radius: 7px;
+  background: white;
+}
+.primary {
+  background: #233641;
+  color: white;
+  border-color: #233641;
+  font-weight: 650;
+}
+.strip {
+  border-top: 1px solid #cccfc9;
+  margin-top: 26px;
+  padding: 17px 0;
+}
+.strip span {
+  background: #ddefdf;
+  color: #20583c;
+  padding: 4px 10px;
+  border-radius: 20px;
+}
+.lanes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+.lane {
+  border-radius: 12px;
+  background: #e9e8e2;
+  border: 1px solid #d5d6cf;
+  padding: 14px;
+  min-height: 250px;
+}
+.lane h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 14px;
+}
+.lane h2 i {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #8696b0;
+}
+.lane1 h2 i {
+  background: #c58c2d;
+}
+.lane2 h2 i {
+  background: #4b987d;
+}
+.lane em {
+  font: 12px monospace;
+  color: #58636a;
+  background: #fff9;
+  border-radius: 12px;
+  padding: 2px 7px;
+}
+article,
+.history,
+dialog {
+  background: white;
+  border: 1px solid #d1d6d3;
+  border-radius: 10px;
+  padding: 16px;
+}
+article {
+  box-shadow: 0 2px 3px #27352b0c;
+  margin-bottom: 10px;
+}
+article[draggable="true"] {
+  cursor: grab;
+}
+.meta small {
+  padding: 2px 7px;
+  border-radius: 4px;
+}
+.Evidence {
+  color: #344d72;
+  background: #e4edf9;
+}
+.Hypothesis {
+  color: #714e18;
+  background: #fff0cc;
+}
+.Decision {
+  color: #276343;
+  background: #ddf0de;
+}
+code,
+time,
+small {
+  color: #52636a;
+}
+.move {
+  margin-top: 16px;
+  border-top: 1px solid #e5e8e4;
+  padding-top: 9px;
+  color: #56636b;
+}
+.move select {
+  font: 12px Arial;
+  background: #f7f8f6;
+  border: 1px solid #d9ded9;
+  border-radius: 4px;
+  padding: 4px;
+}
+.empty {
+  border: 1px dashed #bac5bb;
+  padding: 16px;
+  text-align: center;
+}
+.history {
+  margin-top: 20px;
+}
+.history ol {
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+  max-height: 300px;
+  overflow: auto;
+}
+.history li {
+  border-top: 1px solid #e0e4df;
+  padding: 9px 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+}
+dialog {
+  width: min(420px, 92vw);
+  margin: auto;
+}
+dialog::backdrop {
+  background: #15232db3;
+}
+dialog label {
+  display: grid;
+  gap: 5px;
+  margin: 12px 0;
+  font-weight: 600;
+}
+input,
+textarea,
+dialog select {
+  border: 1px solid #b8c3bd;
+  border-radius: 5px;
+  padding: 8px;
+}
+.actions {
+  justify-content: flex-end;
+}
+button:focus-visible,
+select:focus-visible {
+  outline: 3px solid #41836f;
+  outline-offset: 2px;
+}
+@media (max-width: 780px) {
+  .lanes {
+    grid-template-columns: 1fr;
+  }
+  .lane {
+    min-height: 130px;
+  }
+  main {
+    padding: 24px 4vw;
+  }
+  header span {
+    font-size: 9px;
+  }
+}
